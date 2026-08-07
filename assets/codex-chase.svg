@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="A runner chasing the Codex logo, which keeps floating just out of reach">
+  <title>Still chasing it</title>
+
+  <style>
+    .bg   { fill: #eef1f5; }
+    .fig  { fill: none; stroke: #2e3192; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+    .head { fill: #2e3192; }
+    .mark { fill: #14163c; }
+    .rule { stroke: #00aeef; stroke-width: 3; stroke-linecap: round; }
+    .whoosh { stroke: #00aeef; stroke-width: 4; stroke-linecap: round; opacity: 0; }
+    .cap  { fill: #949aab; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; letter-spacing: 1.4px; }
+
+    /* four-pose run cycle: one limb frame visible at a time */
+    .frame { opacity: 0; animation: cycle .56s steps(1, end) infinite; }
+    .f2 { animation-delay: .14s; }
+    .f3 { animation-delay: .28s; }
+    .f4 { animation-delay: .42s; }
+    @keyframes cycle {
+      0%, 24.9% { opacity: 1; }
+      25%, 100% { opacity: 0; }
+    }
+
+    .runner { animation: bob .28s ease-in-out infinite; }
+    @keyframes bob {
+      0%, 100% { transform: translateY(0); }
+      50%      { transform: translateY(-5px); }
+    }
+
+    /* the logo drifts up and away every time he closes the gap */
+    .codex { animation: float 2.4s ease-in-out infinite; }
+    @keyframes float {
+      0%, 100% { transform: translate(0, 0); }
+      50%      { transform: translate(12px, -14px); }
+    }
+
+    .ground { animation: scroll .5s linear infinite; }
+    @keyframes scroll { to { transform: translateX(-40px); } }
+
+    .w1 { animation: whoosh .56s linear infinite; }
+    .w2 { animation: whoosh .56s linear .18s infinite; }
+    .w3 { animation: whoosh .56s linear .36s infinite; }
+    @keyframes whoosh {
+      0%   { opacity: 0; transform: translateX(24px); }
+      35%  { opacity: .85; }
+      100% { opacity: 0; transform: translateX(-46px); }
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .bg   { fill: #0f1230; }
+      .fig  { stroke: #9ea3f0; }
+      .head { fill: #9ea3f0; }
+      .mark { fill: #eaecf7; }
+      .cap  { fill: #6f76a0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .frame, .runner, .codex, .ground, .whoosh { animation: none; }
+      .f1 { opacity: 1; }
+    }
+  </style>
+
+  <rect class="bg" width="900" height="220" rx="8"/>
+
+  <!-- ground: a dashed rule scrolling to sell the stride -->
+  <g class="ground">
+    <line class="rule" x1="-80" y1="178" x2="980" y2="178" stroke-dasharray="14 26"/>
+  </g>
+
+  <!-- speed lines trailing the runner -->
+  <g>
+    <line class="whoosh w1" x1="150" y1="96"  x2="196" y2="96"/>
+    <line class="whoosh w2" x1="132" y1="122" x2="188" y2="122"/>
+    <line class="whoosh w3" x1="158" y1="148" x2="200" y2="148"/>
+  </g>
+
+  <!-- torso leans forward, elbows stay bent: reads as running, not walking -->
+  <g class="runner">
+    <circle class="head" cx="270" cy="75" r="12"/>
+    <path class="fig" d="M262 90 L248 118"/>
+
+    <g class="frame f1">
+      <path class="fig" d="M248 118 L272 132 L266 158"/>
+      <path class="fig" d="M248 118 L232 146 L210 172"/>
+      <path class="fig" d="M262 90 L280 104 L292 92"/>
+      <path class="fig" d="M262 90 L244 104 L232 120"/>
+    </g>
+    <g class="frame f2">
+      <path class="fig" d="M248 118 L262 142 L272 168"/>
+      <path class="fig" d="M248 118 L238 140 L252 150"/>
+      <path class="fig" d="M262 90 L272 106 L280 94"/>
+      <path class="fig" d="M262 90 L252 104 L242 116"/>
+    </g>
+    <g class="frame f3">
+      <path class="fig" d="M248 118 L266 146 L280 176"/>
+      <path class="fig" d="M248 118 L234 140 L218 160"/>
+      <path class="fig" d="M262 90 L244 104 L232 120"/>
+      <path class="fig" d="M262 90 L280 104 L292 92"/>
+    </g>
+    <g class="frame f4">
+      <path class="fig" d="M248 118 L256 146 L250 174"/>
+      <path class="fig" d="M248 118 L240 138 L258 146"/>
+      <path class="fig" d="M262 90 L252 104 L242 116"/>
+      <path class="fig" d="M262 90 L272 106 L280 94"/>
+    </g>
+  </g>
+
+  <!-- Codex mark, from svgl.app -->
+  <g class="codex">
+    <g transform="translate(576, 40) scale(4.2)">
+      <path class="mark" fill-rule="evenodd" clip-rule="evenodd" d="M8.086.457a6.105 6.105 0 013.046-.415c1.333.153 2.521.72 3.564 1.7a.117.117 0 00.107.029c1.408-.346 2.762-.224 4.061.366l.063.03.154.076c1.357.703 2.33 1.77 2.918 3.198.278.679.418 1.388.421 2.126a5.655 5.655 0 01-.18 1.631.167.167 0 00.04.155 5.982 5.982 0 011.578 2.891c.385 1.901-.01 3.615-1.183 5.14l-.182.22a6.063 6.063 0 01-2.934 1.851.162.162 0 00-.108.102c-.255.736-.511 1.364-.987 1.992-1.199 1.582-2.962 2.462-4.948 2.451-1.583-.008-2.986-.587-4.21-1.736a.145.145 0 00-.14-.032c-.518.167-1.04.191-1.604.185a5.924 5.924 0 01-2.595-.622 6.058 6.058 0 01-2.146-1.781c-.203-.269-.404-.522-.551-.821a7.74 7.74 0 01-.495-1.283 6.11 6.11 0 01-.017-3.064.166.166 0 00.008-.074.115.115 0 00-.037-.064 5.958 5.958 0 01-1.38-2.202 5.196 5.196 0 01-.333-1.589 6.915 6.915 0 01.188-2.132c.45-1.484 1.309-2.648 2.577-3.493.282-.188.55-.334.802-.438.286-.12.573-.22.861-.304a.129.129 0 00.087-.087A6.016 6.016 0 015.635 2.31C6.315 1.464 7.132.846 8.086.457zm-.804 7.85a.848.848 0 00-1.473.842l1.694 2.965-1.688 2.848a.849.849 0 001.46.864l1.94-3.272a.849.849 0 00.007-.854l-1.94-3.393zm5.446 6.24a.849.849 0 000 1.695h4.848a.849.849 0 000-1.696h-4.848z"/>
+    </g>
+  </g>
+
+  <text class="cap" x="872" y="204" text-anchor="end">CODEX AMBASSADOR · BUCHAREST</text>
+</svg>
