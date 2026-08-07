@@ -13,8 +13,8 @@ real-estate crowdfunding platform. Bucharest, 44.43°N.
 
 - I organize the most engaging and empowering Codex events as an ambassador in Bucharest, Romania
 - I bring ideas to life as a founder
-- Agentic workflows, automation, and AI-assisted tools
-- High stakes machine learning systems
+- I build AI systems, agentic workflows and delightful products
+- I encourage other founders to think bigger
 
 ### Elsewhere
 
