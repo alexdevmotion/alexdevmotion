@@ -1,13 +1,13 @@
-## Hello world. Alex here.
+## Alex Constantin
 
-Founder, builder, and agentic engineer based in Bucharest. My background is in
-computer science and machine learning, and I like turning ambiguous problems
-into systems people actually use.
+🛠️ Builder · 🚀 Founder · Codex Ambassador
 
-Currently co-founder & CTO at [stock.estate](https://stock.estate), Romania's
-first and largest real estate crowdfunding platform. Through [DevMotion](https://devmotion.ro),
-my own company, I do contract machine learning work and build AI systems for
-people who need to move from idea to working product.
+Building products that deliver value brings me joy.
+
+Empowering people to be more ambitious and succeed at it brings me even more joy.
+
+Cofounder & CTO at [stock.estate](https://stock.estate) — Romania's first and largest
+real-estate crowdfunding platform. Bucharest, 44.43°N.
 
 ### What I build
 
@@ -15,16 +15,9 @@ people who need to move from idea to working product.
 - Agentic workflows, automation, and AI-assisted tools
 - High stakes machine learning systems
 
-### Links
+### Elsewhere
 
-- [LinkedIn](https://www.linkedin.com/in/alexdevmotion)
-- [stock.estate](https://stock.estate)
-- [DevMotion](https://devmotion.ro)
-- [Personal website](https://constantin.al)
-
-### Stats
-
-<div style="display:flex">
-    <img height="150" style="padding-right:1rem" src="https://github-readme-stats.vercel.app/api?username=alexdevmotion&show_icons=true&theme=react" alt="GitHub Stats">
-    <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs?username=alexdevmotion&layout=compact&theme=react" alt="Most Used Languages">
-</div>
+[constantin.al](https://constantin.al) ·
+[X](https://x.com/le_alecs) ·
+[LinkedIn](https://www.linkedin.com/in/alexdevmotion) ·
+[DevMotion](https://devmotion.ro)
